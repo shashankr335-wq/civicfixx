@@ -7,6 +7,10 @@
 [![Storage](https://img.shields.io/badge/Storage-Dual--Mode_(Local_+_AWS)-blue)]()
 [![Tests](https://img.shields.io/badge/Tests-10%2F10_Passed-brightgreen)](tests/)
 
+**GitHub:** https://github.com/shashankr335-wq/civicfixx
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/shashankr335-wq/civicfixx)
+
 ---
 
 ## 1. Project Title
