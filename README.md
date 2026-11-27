@@ -1,4 +1,8 @@
-# CivicFix 🛡️
+# CivicFix 🛡️### Off Campus 2026
+
+Participating in AWS Off Campus Bengaluru.
+
+My Off Campus Code: **B4VD9T**
 > **Turn real-world problems into trackable action.**
 
 [![AWS Technology](https://img.shields.io/badge/AWS_Tech-Strands_Agents_SDK-orange?logo=amazon-aws)](https://github.com/strands-agents/harness-sdk)
